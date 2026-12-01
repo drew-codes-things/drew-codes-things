@@ -16,6 +16,7 @@ just a guy bro, i'm 5'5
 
 ## Recently updated
 
+- [RedditDownloaderV4](https://github.com/drew-codes-things/RedditDownloaderV4) `Python` - A Devvit app that routes subreddit media links through Discord to a local yt-dlp download service
 - [ArtyCode](https://github.com/drew-codes-things/ArtyCode) `Python` - A coding agent in your terminal that runs on your own Arty brain: it reads, edits and runs your code, and asks before changing it
 - [starfire.ai](https://github.com/drew-codes-things/starfire.ai) `Python` - A terminal-themed local AI chat interface for Ollama and hosted models, with tools, memory, notes, automations and email, plus a desktop app.
 - [Arty](https://github.com/drew-codes-things/Arty) `Python` - Self-hosted AI assistant for your own homelab: a brain with memory and tools, plus desktop, Android, iPhone, voice, Telegram and Discord apps.
@@ -23,4 +24,3 @@ just a guy bro, i'm 5'5
 - [VideoDL](https://github.com/drew-codes-things/VideoDL) `Python` - A self-hosted web UI for downloading video via yt-dlp, with quality tiers, live progress, and a persistent download history
 - [SpotMP3](https://github.com/drew-codes-things/SpotMP3) `Python` - Self-hosted web app that turns Spotify and YouTube links (tracks, albums, playlists) into tagged MP3s with cover art
 - [BeatQuestStudio](https://github.com/drew-codes-things/BeatQuestStudio) `TypeScript` - A browser Beat Saber map maker that auto-maps any song from Easy to Expert+, with an editor, batch mode, and Quest install and song viewer
-- [Tasks](https://github.com/drew-codes-things/Tasks) `Python` - Self-hosted take on Todoist: to-do lists with due dates, priorities, subtasks, repeats and a quick add line that reads plain text
