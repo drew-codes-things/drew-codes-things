@@ -16,11 +16,11 @@ just a guy bro, i'm 5'5
 
 ## Recently updated
 
+- [Unit4_Past_Paper_June_2022](https://github.com/drew-codes-things/Unit4_Past_Paper_June_2022) `Python` - Past papers and testing, ready for you when you need it. Exams are in January.
+- [Unit_4_Past_Paper_June_2025](https://github.com/drew-codes-things/Unit_4_Past_Paper_June_2025) `Python`
+- [Unit-4_Past_Paper_January_2026](https://github.com/drew-codes-things/Unit-4_Past_Paper_January_2026) `Python`
 - [RedditDownloaderV4](https://github.com/drew-codes-things/RedditDownloaderV4) `Python` - A Devvit app that routes subreddit media links through Discord to a local yt-dlp download service
 - [ArtyCode](https://github.com/drew-codes-things/ArtyCode) `Python` - A coding agent in your terminal that runs on your own Arty brain: it reads, edits and runs your code, and asks before changing it
 - [starfire.ai](https://github.com/drew-codes-things/starfire.ai) `Python` - A terminal-themed local AI chat interface for Ollama and hosted models, with tools, memory, notes, automations and email, plus a desktop app.
 - [Arty](https://github.com/drew-codes-things/Arty) `Python` - Self-hosted AI assistant for your own homelab: a brain with memory and tools, plus desktop, Android, iPhone, voice, Telegram and Discord apps.
 - [ArtyEngine](https://github.com/drew-codes-things/ArtyEngine) `Python` - Arty's own model server: serves models from its own store inside a VRAM budget, pulls from Hugging Face, speculative decoding, one HTTP API. Python standard library only.
-- [VideoDL](https://github.com/drew-codes-things/VideoDL) `Python` - A self-hosted web UI for downloading video via yt-dlp, with quality tiers, live progress, and a persistent download history
-- [SpotMP3](https://github.com/drew-codes-things/SpotMP3) `Python` - Self-hosted web app that turns Spotify and YouTube links (tracks, albums, playlists) into tagged MP3s with cover art
-- [BeatQuestStudio](https://github.com/drew-codes-things/BeatQuestStudio) `TypeScript` - A browser Beat Saber map maker that auto-maps any song from Easy to Expert+, with an editor, batch mode, and Quest install and song viewer
