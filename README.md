@@ -21,6 +21,6 @@ just a guy bro, i'm 5'5
 - [Arty](https://github.com/drew-codes-things/Arty) `Python` - Self-hosted AI assistant for your own homelab: a brain with memory and tools, plus desktop, Android, iPhone, voice, Telegram and Discord apps.
 - [ArtyEngine](https://github.com/drew-codes-things/ArtyEngine) `Python` - Arty's own model server: serves models from its own store inside a VRAM budget, pulls from Hugging Face, speculative decoding, one HTTP API. Python standard library only.
 - [ArtyCode](https://github.com/drew-codes-things/ArtyCode) `Python` - A coding agent in your terminal that runs on your own Arty brain: it reads, edits and runs your code, and asks before changing it
-- [Unit4_Past_Paper_June_2022](https://github.com/drew-codes-things/Unit4_Past_Paper_June_2022) `Python` - Past papers and testing, ready for you when you need it. Exams are in January.
-- [Unit_4_Past_Paper_June_2025](https://github.com/drew-codes-things/Unit_4_Past_Paper_June_2025) `Python`
-- [Unit-4_Past_Paper_January_2026](https://github.com/drew-codes-things/Unit-4_Past_Paper_January_2026) `Python`
+- [VideoDL](https://github.com/drew-codes-things/VideoDL) `Python` - A self-hosted web UI for downloading video via yt-dlp, with quality tiers, live progress, and a persistent download history
+- [SpotMP3](https://github.com/drew-codes-things/SpotMP3) `Python` - Self-hosted web app that turns Spotify and YouTube links (tracks, albums, playlists) into tagged MP3s with cover art
+- [BeatQuestStudio](https://github.com/drew-codes-things/BeatQuestStudio) `TypeScript` - A browser Beat Saber map maker that auto-maps any song from Easy to Expert+, with an editor, batch mode, and Quest install and song viewer
