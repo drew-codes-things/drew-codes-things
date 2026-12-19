@@ -16,10 +16,10 @@ just a guy bro, i'm 5'5
 
 ## Recently updated
 
-- [ArtyBox](https://github.com/drew-codes-things/ArtyBox) `TypeScript` - A web client for talking with Arty through an animated VRM character, with captions, hold-to-talk and bundled freely licensed default characters.
 - [Arty](https://github.com/drew-codes-things/Arty) `Python` - Self-hosted AI assistant for your own homelab: a brain with memory and tools, plus desktop, Android, iPhone, voice, Telegram and Discord apps.
-- [ArtyEngine](https://github.com/drew-codes-things/ArtyEngine) `Python` - Arty's own model server: serves models from its own store inside a VRAM budget, pulls from Hugging Face, speculative decoding, one HTTP API. Python standard library only.
 - [ArtyCode](https://github.com/drew-codes-things/ArtyCode) `Python` - A coding agent in your terminal that runs on your own Arty brain: it reads, edits and runs your code, and asks before changing it
+- [ArtyBox](https://github.com/drew-codes-things/ArtyBox) `TypeScript` - A web client for talking with Arty through an animated VRM character, with captions, hold-to-talk and bundled freely licensed default characters.
+- [ArtyEngine](https://github.com/drew-codes-things/ArtyEngine) `Python` - Arty's own model server: serves models from its own store inside a VRAM budget, pulls from Hugging Face, speculative decoding, one HTTP API. Python standard library only.
 - [artybox-patcher](https://github.com/drew-codes-things/artybox-patcher) `JavaScript` - Patch, validator, checker and Unity converter for loading your own avatars into ArtyBox
 - [starfire.ai](https://github.com/drew-codes-things/starfire.ai) `Python` - A terminal-themed local AI chat interface for Ollama and hosted models, with tools, memory, notes, automations and email, plus a desktop app.
 - [KeepNotes](https://github.com/drew-codes-things/KeepNotes) `Python` - Self-hosted take on Google Keep: notes and checklists with pins, colours, tags, search, reminders, an archive and a bin
